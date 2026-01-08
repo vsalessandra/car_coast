@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Comparativo - CarCost</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="page">
+    <div class="card">
+        <h1>Comparativo de Combustíveis</h1>
+        <p class="subtitle">Descubra qual combustível é mais vantajoso para seu carro</p>
+
+        <form action="/comparar" method="post">
+            <label>Km rodados por mês</label>
+            <input type="number" step="any" name="kmPorMes" placeholder="Ex: 1200" required>
+
+            <h3>Gasolina</h3>
+            <label>Consumo (km/l)</label>
+            <input type="number" step="any" name="consumoGasolina" placeholder="Ex: 12" required>
+            <label>Preço (R$)</label>
+            <input type="number" step="any" name="precoGasolina" placeholder="Ex: 5.89" required>
+
+            <h3>Etanol</h3>
+            <label>Consumo (km/l)</label>
+            <input type="number" step="any" name="consumoEtanol" placeholder="Ex: 8" required>
+            <label>Preço (R$)</label>
+            <input type="number" step="any" name="precoEtanol" placeholder="Ex: 4.50" required>
+
+            <button type="submit">Comparar</button>
+        </form>
+
+        <a href="/" class="btn">Voltar</a>
+    </div>
+</div>
+</body>
+</html>

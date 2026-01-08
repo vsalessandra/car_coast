@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Resultado - CarCost</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <h1>Resultado</h1>
+        <p class="subtitle">Veja os custos do seu carro</p>
+
+        <div class="result purple">
+            Gasto mensal
+            <strong>R$ <span th:text="${#numbers.formatDecimal(mensal, 1, 2)}"></span></strong>
+        </div>
+
+        <div class="result purple">
+            Gasto diário
+            <strong>R$ <span th:text="${#numbers.formatDecimal(diario, 1, 2)}"></span></strong>
+        </div>
+
+        <div class="result purple">
+            Custo por km
+            <strong>R$ <span th:text="${#numbers.formatDecimal(porKm, 1, 2)}"></span></strong>
+        </div>
+
+        <div class="result purple">
+            <strong><span th:text="${tanques}"></span></strong> tanques por mês
+        </div>
+
+        <a href="/" class="btn">Nova simulação</a>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ===== Layout geral ===== */
+.page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ===== Card principal ===== */
+.card {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* ===== Textos ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+
+/* ===== Formulário ===== */
+label {
+    font-size: 0.9rem;
+    color: #333;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+/* ===== Botões ===== */
+button,
+.btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    border: none;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+button:hover,
+.btn:hover {
+    transform: scale(1.03);
+}
+
+/* ===== Resultados ===== */
+.result {
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 14px;
+    color: #fff;
+    text-align: center;
+}
+
+.result strong {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.2rem;
+}
+
+/* ===== Cores ===== */
+.purple { background: purple }
+
+/* ===== Responsividade extra ===== */
+@media (max-width: 480px) {
+    .card {
+        padding: 22px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .subtitle {
+        font-size: 0.9rem;
+    }
+
+    input,
+    button,
+    .btn {
+        font-size: 0.95rem;
+        padding: 12px;
+    }
+}

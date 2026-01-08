@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>CarCost</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="page">
+    <div class="card">
+        <h1>CarCost</h1>
+        <p class="subtitle">Descubra quanto seu carro custa por mês</p>
+
+        <form action="/calcular" method="post">
+            <label>Km rodados por mês</label>
+            <input type="number" step="any" name="kmPorMes" required>
+
+            <label>Consumo do carro (km/l)</label>
+            <input type="number" step="any" name="consumo" required>
+
+            <label>Preço do combustível (R$)</label>
+            <input type="number" step="any" name="preco" required>
+
+            <button type="submit">Calcular</button>
+        </form>
+
+        <hr>
+
+        <a href="/comparativo" class="btn">Comparativo de Combustíveis</a>
+    </div>
+</div>
+</body>
+</html>
